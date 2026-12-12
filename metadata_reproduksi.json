@@ -1,0 +1,53 @@
+{
+  "tanggal_eksekusi": "2026-10-12 03:13:05",
+  "ns3_versi": "3.43",
+  "sumber_unduhan": "https://www.nsnam.org/releases/ns-allinone-3.43.tar.bz2",
+  "kelas_reno": "TcpLinuxReno",
+  "kelas_cubic": "TcpCubic",
+  "bandwidth": "10Mbps",
+  "ukuran_data_byte": 5000000,
+  "segment_size": 1448,
+  "seed_rng": 12345,
+  "run": [
+    1,
+    2,
+    3
+  ],
+  "kondisi": [
+    [
+      "C1: delay 0 ms, loss 0%",
+      0,
+      0.0
+    ],
+    [
+      "C2: delay 20 ms, loss 0%",
+      20,
+      0.0
+    ],
+    [
+      "C3: delay 50 ms, loss 0%",
+      50,
+      0.0
+    ],
+    [
+      "C4: delay 0 ms, loss 0,5%",
+      0,
+      0.005
+    ],
+    [
+      "C5: delay 0 ms, loss 1%",
+      0,
+      0.01
+    ],
+    [
+      "C6: delay 20 ms, loss 0,5%",
+      20,
+      0.005
+    ]
+  ],
+  "build_profile": "optimized",
+  "gcc": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "python": "3.13.16",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0"
+}
